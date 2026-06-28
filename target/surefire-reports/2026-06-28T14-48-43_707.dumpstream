@@ -1,0 +1,5 @@
+# Created at 2026-06-28T14:48:43.821
+Boot Manifest-JAR contains absolute paths in classpath 'D:\Fsoft\Java\stockpilot\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
